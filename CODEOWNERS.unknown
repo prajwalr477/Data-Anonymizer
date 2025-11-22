@@ -1,0 +1,19 @@
+# CODEOWNERS file for repository access control
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners - these users are requested for review when anyone opens a pull request
+* @dhruva1311 @aadhyadarshan @Sivagamasundari @github-userid-01 @userid-02 @user-id-03 @userid-04
+
+# Specific file/folder ownership
+# Documentation
+docs/ @dhruva1311 @aadhyadarshan @Sivagamasundari @github-userid-01 @userid-02 @user-id-03 @userid-04
+
+# Configuration files
+*.json @dhruva1311 @aadhyadarshan @Sivagamasundari @github-userid-01 @userid-02 @user-id-03 @userid-04
+*.yml @dhruva1311 @aadhyadarshan @Sivagamasundari @github-userid-01 @userid-02 @user-id-03 @userid-04
+*.yaml @dhruva1311 @aadhyadarshan @Sivagamasundari @github-userid-01 @userid-02 @user-id-03 @userid-04
+
+# Student IDs / instructions:
+# Students: please add your GitHub usernames to the relevant lines above.
+# Example: docs/ @dhruva1311 @aadhyadarshan @Sivagamasundari @your-github-handle
+# Leave this file as-is until everyone has added their handles, then remove these instructions.

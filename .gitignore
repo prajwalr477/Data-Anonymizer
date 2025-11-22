@@ -1,0 +1,88 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+logs/
+uploads/
+dist/
+build/
+
+
+# -----------------------------
+#  Python & FastAPI ignores
+# -----------------------------
+__pycache__/
+*__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Ignore all _cache folders anywhere
+**/_cache/
+*/_cache/
+_cache/
+
+# Virtual environments
+.venv/
+*/.venv/
+**/.venv/
+venv/
+*/venv/
+**/venv/
+
+# Environment files
+.env
+*.env
+.env.*
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Node.js / Backend ignores
+# -----------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# -----------------------------
+# React Frontend (Vercel)
+# -----------------------------
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+frontend/build/
+
+# -----------------------------
+# VSCode / IDE
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Temporary / Backup
+# -----------------------------
+*.tmp
+*.bak
+*.swp
+
+# -----------------------------
+# PDF / Reports (if generated)
+# -----------------------------
+*.pdf
+reports/

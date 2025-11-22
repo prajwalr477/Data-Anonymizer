@@ -1,0 +1,204 @@
+.file-anonymize {
+  padding: 0;
+}
+
+.file-anonymize__header {
+  margin-bottom: var(--space-2xl);
+  text-align: center;
+}
+
+.file-anonymize__header h2 {
+  color: var(--color-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.file-anonymize__header p {
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.file-anonymize__content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.file-drop-zone {
+  background-color: var(--color-surface);
+  border: 3px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl) var(--space-xl);
+  text-align: center;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.file-drop-zone:hover,
+.file-drop-zone--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-bg-tertiary);
+}
+
+.file-drop-zone__icon {
+  font-size: 64px;
+  margin-bottom: var(--space-lg);
+}
+
+.file-drop-zone h3 {
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-md);
+}
+
+.file-drop-zone p {
+  color: var(--color-text-secondary);
+  margin: var(--space-md) 0;
+}
+
+.file-drop-zone__button {
+  display: inline-block;
+  padding: var(--space-md) var(--space-xl);
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-weight: 500;
+}
+
+.file-drop-zone__button:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.file-drop-zone__hint {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-tertiary);
+}
+
+.file-selected {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-bg-tertiary);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-xl);
+}
+
+.file-info__icon {
+  font-size: 40px;
+}
+
+.file-info__details {
+  flex: 1;
+}
+
+.file-info__details h4 {
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+  font-size: var(--font-size-base);
+}
+
+.file-info__details p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  margin: 0;
+}
+
+.file-info__remove {
+  background: none;
+  border: none;
+  font-size: var(--font-size-xl);
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.file-info__remove:hover {
+  background-color: var(--color-error-light);
+  color: var(--color-error);
+}
+
+.file-actions {
+  margin-bottom: var(--space-xl);
+}
+
+.file-result {
+  padding: var(--space-xl);
+  background-color: var(--color-success-light);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-success);
+}
+
+.file-result h4 {
+  color: var(--color-success);
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: var(--font-size-xl);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.entities-detected {
+  margin-bottom: var(--space-lg);
+}
+
+.entities-detected h5 {
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-md);
+  font-size: var(--font-size-base);
+}
+
+.entities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.entity-badge {
+  padding: 6px 12px;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+}
